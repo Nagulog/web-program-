@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>230191601039</title>
+<style>
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+    }
+
+    #container {
+        max-width: 900px;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    #info {
+        margin-top: 20px;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        background-color: #f9f9f9;
+        text-align: left;
+    }
+
+    iframe {
+        margin-top: 20px;
+        border: none;
+        border-radius: 8px;
+    }
+</style>
+<script>
+function showPlace(location) {
+    let mapFrame = document.getElementById("mapframe");
+    let infoBox = document.getElementById("info");
+    mapFrame.src = "https://www.google.com/maps?q=" + location + "&output=embed";
+    let content = "";
+    if (location.includes("Delhi")) {
+        content = "<h2>Delhi</h2><p>Delhi is the capital city of India, known for the Red Fort, India Gate, Qutub Minar, and bustling markets like Chandni Chowk.</p>";
+    } else if (location.includes("Kolkata")) {
+        content = "<h2>Kolkata</h2><p>Kolkata, the cultural capital of India, is famous for Howrah Bridge, Victoria Memorial, and its literary and artistic heritage.</p>";
+    } else if (location.includes("Tamil Nadu")) {
+        content = "<h2>Tamil Nadu</h2><p>Tamil Nadu is a southern state rich in culture, famous for temples in Madurai, beaches in Chennai, and heritage sites like Mahabalipuram.</p>";
+    }
+    infoBox.innerHTML = content;
+}
+</script>
+</head>
+<body>
+<div id="container">
+    <h1>The map and area elements</h1>
+    <p>Click on the hotspot to see the place on the map and read about it.</p>
+    <img src="india.jpg" alt="Workspace" usemap="#workmap" width="800" height="900">
+
+    <map name="workmap">
+        <area shape="circle" coords="254,263,15" alt="Delhi" href="javascript:void(0);" onclick="showPlace('Delhi,India')">
+        <area shape="circle" coords="554,440,15" alt="Kolkata" href="javascript:void(0);" onclick="showPlace('Kolkata,India')">
+        <area shape="circle" coords="307,741,15" alt="Tamil Nadu" href="javascript:void(0);" onclick="showPlace('Tamil Nadu,India')">
+    </map>
+    <div id="info">
+      <h2>India</h2>
+      <p>click on map see details and location.</p>
+    </div>
+    <iframe id="mapframe" src="https://www.google.com/maps?q=India&output=embed" width="600" height="400"></iframe>
+</div>
+</body>
+</html>

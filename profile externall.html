@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>230191601039</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        /* General body styling for a clean background */
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #ece9e6, #ffffff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        /* Card container styles */
+        #card {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 320px;
+            background-color: white;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            border-radius: 15px; /* Slightly more rounded corners */
+            text-align: center;
+            padding: 30px; /* Increased padding */
+            transition: transform 0.3s ease-in-out;
+        }
+
+        #card:hover {
+            transform: translateY(-10px); /* Lifts the card on hover */
+        }
+
+        /* Profile image styles */
+        #card img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #e0e0e0; /* Thicker, softer border */
+            margin-bottom: 20px; /* Increased margin */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Subtle shadow on the image */
+        }
+
+        /* Text styles */
+        #card h2 {
+            margin: 0 0 5px 0;
+            color: #333;
+        }
+
+        #card p {
+            margin: 0 0 5px 0;
+            color: #555;
+            font-size: 1em;
+        }
+
+        #card h5 {
+            margin-top: 20px;
+            color: #777;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        /* Social links container */
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            gap: 20px; /* Spacing between icons */
+        }
+
+        /* Social icon styles with hover effects */
+        .social-links a {
+            color: #4a4a4a;
+            font-size: 1.5em;
+            transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+        }
+
+        .social-links a:hover {
+            color: #0077b5; /* LinkedIn color on hover */
+            transform: scale(1.2); /* Slightly enlarges the icon on hover */
+        }
+
+        /* Specific icon colors on hover */
+        .social-links a:nth-child(2):hover {
+            color: #333; /* GitHub color on hover */
+        }
+
+        .social-links a:nth-child(3):hover {
+            color: #c13584; /* Instagram color on hover */
+        }
+    </style>
+</head>
+<body>
+    <div id="card">
+        <img src="profile.jpg" alt="Profile Picture">
+        <h2>Nataraj vk</h2>
+        <p>CSE IoT</p>
+        <p>CRESCENT</p>
+        <h5>External CSS</h5>
+        <div class="social-links">
+            <a href="https://www.linkedin.com/in/nataraj-v-k-3539b831b" target="_blank">
+                <i class="fa fa-linkedin"></i>
+            </a>
+            <a href="https://github.com/Nagulog" target="_blank">
+                <i class="fa fa-github"></i>
+            </a>
+            <a href="https://www.instagram.com/nagul_og/" target="_blank">
+                <i class="fa fa-instagram"></i>
+            </a>
+        </div>
+    </div>
+</body>
+</html>

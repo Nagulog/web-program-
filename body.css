@@ -1,0 +1,112 @@
+body {
+    background: radial-gradient(circle, #f8fafc 0%, #e0e7ef 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+header {
+    text-align: center;
+    padding: 30px 0 10px 0;
+    background: #3166d2;
+    color: #fff;
+    font-size: 2rem;
+    letter-spacing: 2px;
+    box-shadow: 0 3px 10px rgba(49,102,210,0.12);
+}
+
+.container {
+    background: #fff;
+    max-width: 500px;
+    margin: 32px auto 0 auto;
+    padding: 32px 28px;
+    border-radius: 16px;
+    box-shadow: 0 5px 32px rgba(49,102,210,0.15);
+}
+
+form label {
+    display: block;
+    margin-top: 14px;
+    font-weight: 600;
+    color: #282e38;
+}
+
+input[type=text], input[type=email], input[type=date], input[type=file], textarea, select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1.5px solid #bcc9de;
+    border-radius: 6px;
+    margin-top: 6px;
+    margin-bottom: 14px;
+    font-size: 1rem;
+    background: #f2f7fd;
+    transition: border 0.2s;
+    box-sizing: border-box;
+}
+
+input[type=text]:focus, input[type=email]:focus, input[type=date]:focus, textarea:focus, select:focus {
+    border: 1.5px solid #3166d2;
+    outline: none;
+    background: #edf3fc;
+}
+
+input[type=file] {
+    background: transparent;
+    border: none;
+}
+
+fieldset.radio-group {
+    border: none;
+    margin: 0 0 16px 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+.radio-group input[type=radio] {
+    accent-color: #3166d2;
+    margin-right: 6px;
+    transform: scale(1.18);
+}
+.radio-group label {
+    margin: 0 8px 0 0;
+    font-weight: 500;
+    color: #2c3362;
+    cursor: pointer;
+}
+
+textarea {
+    min-height: 70px;
+    resize: vertical;
+}
+
+button[type=submit] {
+    background: linear-gradient(to right, #3166d2 60%, #5792ff 100%);
+    color: #fff;
+    font-weight: bold;
+    width: 100%;
+    padding: 12px 0;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    margin-top: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(49,102,210,0.18);
+    transition: background 0.22s, box-shadow 0.18s;
+}
+
+button[type=submit]:hover, button[type=submit]:focus {
+    background: linear-gradient(to right, #1651bb 60%, #3166d2 100%);
+    box-shadow: 0 4px 16px rgba(49,102,210,0.22);
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 16px 8px;
+    }
+    form label, input, textarea, select, button {
+        font-size: 1em;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chennai Map with Locations</title>
+  <style>
+    body {
+      padding: 40px;
+      background-color: grey;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+    #map_container {
+      position: relative;
+      display: inline-block;
+    }
+    #map_container img {
+      max-width: 600px;
+      height: auto;
+      border: 2px solid #444;
+      border-radius: 8px;
+      display: block;
+    }
+    /* 📍 emoji marker */
+    .map_pin {
+      position: absolute;
+      transform: translate(-50%, -100%);
+      font-size: 28px;
+      pointer-events: none; /* clicks pass to <area> */
+    }
+    iframe {
+      margin-top: 30px;
+      width: 80vw;
+      height: 500px;
+      border: 3px solid #444;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <h2 style="color:white;">Chennai Map with Clickable Locations</h2>
+
+  <div id="map_container">
+    <!-- Map image linked to image map -->
+    <img src="map.jpg" alt="Map of Chennai" usemap="#chennaiMap" />
+
+    <!-- Emoji pointers (same spots as <area>) -->
+    <span class="map_pin" style="left:59.1%; top:52.5%;">📍</span>
+    <span class="map_pin" style="left:70%; top:59.6%;">📍</span>
+  </div>
+
+  <!-- Image map clickable hotspots -->
+  <map name="chennaiMap">
+    <!-- Marina Beach -->
+    <area shape="circle" coords="709,840,20"
+          href="https://en.wikipedia.org/wiki/Marina_Beach"
+          alt="Marina Beach"
+          target="infoFrame" />
+
+    <!-- Adyar -->
+    <area shape="circle" coords="687,954,20"
+          href="https://en.wikipedia.org/wiki/Adyar,_Chennai"
+          alt="Adyar"
+          target="infoFrame" />
+  </map>
+
+  <!-- Info frame -->
+  <iframe id="infoFrame"
+          name="infoFrame"
+          src="about:blank"
+          title="Information Frame"></iframe>
+</body>
+</html>

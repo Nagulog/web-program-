@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.post {
+    padding: 20px;
+    text-align: center;
+}
+
+.image-container {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+    position: relative;
+}
+
+.image-slide {
+    width: 300%;
+    display: flex;
+    animation: slideImages 20s infinite; 
+}
+
+.image-slide img {
+    width: 33.33%; 
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 1s ease-in-out;
+}
+
+@keyframes slideImages {
+    0% {transform: translateX(0);
+    }
+    33.33% {transform: translateX(-33.33%);
+    }
+    66.66% {transform: translateX(-66.66%);
+    }
+    100% {transform: translateX(0);
+    }
+}
+
+.interaction {
+    margin-top: 15px;
+}
+
+button {
+    background: none;
+    border: none;
+    font-size: 16px;
+    color: #007bff;
+    margin: 5px;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+button:hover {
+    color: #0056b3;
+}
+
+.like-btn, .comment-btn {
+    display: inline-flex;
+    align-items: center;
+}
+
+.like-icon, .comment-icon {
+    margin-right: 8px;
+}
